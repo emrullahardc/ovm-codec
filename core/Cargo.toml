@@ -1,0 +1,11 @@
+[package]
+name = "ovm-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+byteorder = "1.5"
+
+[dev-dependencies]
+image = { version = "0.25", features = ["webp"] }
+webp = "0.3"

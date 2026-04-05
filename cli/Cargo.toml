@@ -1,0 +1,13 @@
+[package]
+name = "ovm"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ovm"
+path = "src/main.rs"
+
+[dependencies]
+ovm-core = { path = "../core" }
+image = { version = "0.25", features = ["png", "jpeg"] }
+clap = { version = "4", features = ["derive"] }
